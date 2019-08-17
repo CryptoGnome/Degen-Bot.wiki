@@ -11,3 +11,5 @@ https://youtu.be/qgDTtyh0HnI
 
 **Installation Guide**
 
+https://github.com/CryptoGnome/Degen-Bot/wiki/Installation
+
