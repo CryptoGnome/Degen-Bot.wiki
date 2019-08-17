@@ -1,3 +1,6 @@
+Insert Video Tutorial Here:
+
+_waiting for gnome to make video and link_
 
 ### TradingView Alert Syntax:
 
