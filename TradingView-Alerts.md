@@ -1,8 +1,10 @@
-Insert Video Tutorial Here:
+**Insert Video Tutorial Here:**
 
 _waiting for gnome to make video and link_
 
-### TradingView Alert Syntax:
+----------------------
+
+**TradingView Alert Syntax:**
 
 _**Example To BUY 10 Contracts at Market & Close Any Open Short Positions**_
 
