@@ -5,6 +5,7 @@ After you enter a position DEGEN TAKES OVER and will stop your position out at y
 **Watch the overview video here for more info:**
 
 https://youtu.be/LF8RsS-clG4
+
 https://youtu.be/qgDTtyh0HnI
 
 
